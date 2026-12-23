@@ -1,0 +1,6 @@
+Card serial: 15
+Title: Support Staff: System Login
+Assigned to: Raiyan
+
+Description:
+As a support staff member, I want to log in to the system so that I can access the campus safety reports and emergency requests assigned to me.
