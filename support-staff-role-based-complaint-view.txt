@@ -1,0 +1,6 @@
+Card serial: 16
+Title: Support Staff: Role-Based Complaint View
+Assigned to: Raiyan
+
+Description:
+As a support staff member, I want to view only the complaints relevant to my assigned role—Security, Counselor, or Quality Inspector—so that I can handle cases within my responsibilities.
