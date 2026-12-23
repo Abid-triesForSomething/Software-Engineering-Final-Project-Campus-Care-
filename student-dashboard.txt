@@ -1,0 +1,6 @@
+Card serial: (add after creating the Trello card)
+Title: Student: Dashboard
+Assigned to: Abid
+
+Description:
+As a student, I want to view my dashboard so that I can quickly reach support services.

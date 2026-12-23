@@ -1,0 +1,6 @@
+Card serial: 2
+Title: Student: Account Registration
+Assigned to: Abid
+
+Description:
+As a student, I want to register an account so that I can access the Campus Care system.

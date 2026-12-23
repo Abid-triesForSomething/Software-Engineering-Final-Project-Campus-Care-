@@ -1,0 +1,6 @@
+Card serial: 1
+Title: Student: Lost & Found Reporting
+Assigned to: Abid
+
+Description:
+As a student, I want to report lost or found items so that I can recover my belongings or help others find theirs.

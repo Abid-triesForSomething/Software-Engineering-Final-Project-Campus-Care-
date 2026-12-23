@@ -1,0 +1,6 @@
+Card serial: 4
+Title: Student: Confidential and Anonymous Incident Reporting
+Assigned to: Abid
+
+Description:
+As a student, I want to confidentially and anonymously report bullying, harassment, and campus safety incidents so that the university authorities can take appropriate action while my privacy is respected.
