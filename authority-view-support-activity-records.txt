@@ -1,0 +1,6 @@
+Card serial: 9
+Title: Authority: View Support Activity Records
+Assigned to: Kamrul
+
+Description:
+As a university authority, I want to view complaint and support activity records so that I can monitor the overall situation of student support services.
