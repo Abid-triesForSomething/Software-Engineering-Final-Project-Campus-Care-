@@ -1,0 +1,6 @@
+Card serial: 6
+Title: Student: Counselling Appointment Booking
+Assigned to: Mahraj
+
+Description:
+As a student, I want to book counselling appointments so that I can receive personal or emotional support.
