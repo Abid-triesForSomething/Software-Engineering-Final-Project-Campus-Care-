@@ -1,0 +1,6 @@
+Card serial: 8
+Title: Authority: View Submitted Complaints
+Assigned to: Mahraj
+
+Description:
+As a university authority, I want to view submitted complaints so that I can review reported student issues.

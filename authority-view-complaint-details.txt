@@ -1,0 +1,6 @@
+Card serial: 10
+Title: Authority: View Complaint Details
+Assigned to: Mahraj
+
+Description:
+As a university authority, I want to view complaint details so that I can understand the reported incidents.

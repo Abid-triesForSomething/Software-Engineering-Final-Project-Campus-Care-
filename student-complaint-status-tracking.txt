@@ -1,0 +1,6 @@
+Card serial: 5
+Title: Student: Complaint Status Tracking
+Assigned to: Mahraj
+
+Description:
+As a student, I want to view the status of my submitted complaints so that I can track their progress.
