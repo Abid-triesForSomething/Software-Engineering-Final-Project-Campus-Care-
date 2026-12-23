@@ -1,0 +1,6 @@
+Card serial: 11
+Title: Authority: Support Staff Management & Assignment
+Assigned to: Raiyan
+
+Description:
+As a university authority, I want to manage support staff and assign them to appropriate cases or responsibilities so that complaints and support requests are handled by the relevant staff members.
