@@ -1,0 +1,6 @@
+Card serial: 12
+Title: Authority: Manage Counselling Requests
+Assigned to: Kamrul
+
+Description:
+As a university authority, I want to manage counselling requests so that students can receive the necessary support.

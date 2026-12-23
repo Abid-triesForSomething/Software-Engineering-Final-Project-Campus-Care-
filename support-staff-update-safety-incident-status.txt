@@ -1,0 +1,6 @@
+Card serial: 17
+Title: Support Staff: Update Safety Incident Status
+Assigned to: Kamrul
+
+Description:
+As a support staff member, I want to update the status of handled safety incidents so that their progress can be monitored.
