@@ -1,0 +1,6 @@
+Card serial: 18
+Title: Support Staff: Maintain Handled Case Records
+Assigned to: Kamrul
+
+Description:
+As a support staff member, I want to maintain records of handled cases so that previous support activities can be reviewed.
